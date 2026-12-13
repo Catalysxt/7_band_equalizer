@@ -1,0 +1,14 @@
+7 band equalizer
+
+Questions
+The stereo version uses dual-gang pots rather than single-gang. What is a dual-gang pot?
+The OPA1642 is a dual-opamp IC. How would you represent this on schematic? Would you have two separate opamp symbols and label it OPA1642a
+and OPA1642b? Or would you have it as the rectangle representing the physical pinout of the package? Since it's a schematic, I'll stick with
+the triangle op-amp symbol since we're concerned about the circuit. 
+
+About
+This project allows you to tailor your sound experience.
+
+PCB
+This project has a mono and stereo version. I'll be producing the mono version for simplicity.
+
